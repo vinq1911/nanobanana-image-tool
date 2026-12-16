@@ -6,7 +6,7 @@ toolchain go1.26.12
 
 require (
 	github.com/mark3labs/mcp-go v0.45.0
-	google.golang.org/genai v1.49.0
+	google.golang.org/genai v1.81.0
 )
 
 require (
