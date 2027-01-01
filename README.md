@@ -4,6 +4,18 @@ A standalone image generation tool powered by the Nano Banana 2 model. Designed 
 
 Primary use case: generating children's book illustrations for [bookgen-service](https://github.com/vinq1911/bookgen-service).
 
+## Who uses it and where
+
+| | |
+|---|---|
+| Who uses it | Developers and AI coding tools that need a picture, for example for an app's brand |
+| When | Now and then |
+| Where it runs | On your own computer; the picture itself is made by Google or fal.ai. Nothing runs on our servers |
+
+**What a push, a merge and a tag start:** every push to `main` and every pull request only runs the checks. Nothing is released; people build it themselves.
+
+**Looked after by:** Evil Unicorn.
+
 ## Features
 
 - **MCP server** — plug directly into Claude Code / Claude Desktop as a tool
